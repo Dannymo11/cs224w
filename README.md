@@ -2,7 +2,7 @@
 
 ## Overview
 We model regional interdependencies with Graph Neural Networks to rank candidate locations for new data centers.
-Nodes correspond to geographic regions (cities or grid cells) enriched with features such as electricity cost, renewable energy potential, latency to population centers, and climate risk. Edges encode spatial adjacency and network connectivity. A GNN learns embeddings that capture local and global trade-offs, yielding an overall suitability score for each region and enabling scenario analysis when new data centers are added. We will validate the approach on publicly available datasets (e.g., eGRID, latency, carbon intensity) and compare against heuristic baselines.
+Nodes correspond to geographic regions (cities or grid cells) enriched with features such as electricity cost, renewable energy potential, latency to population centers, and climate risk. Edges encode spatial distance and network connectivity. A GNN learns embeddings that capture local and global trade-offs, yielding an overall suitability score for each region and enabling scenario analysis when new data centers are added. We will validate the approach on publicly available datasets (eGRID, aterio) and compare against baselines.
 
 ## Repository Layout
 - `data/`: Convenience scripts and storage for fetched datasets (`raw/` for downloads, `processed/` for cleaned artifacts). Large files should be ignored via `.gitignore`.
